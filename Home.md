@@ -12,6 +12,12 @@ $$
 
 ###Left Aligned
 
+$$
+\begin{aligned}
+\color{red}{\text{Students who do not use the required tools may receive up to a 50\% reduction in total project points.}}
+\end{aligned}
+$$
+
 
 $$
 \begin{aligned}
