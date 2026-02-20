@@ -72,7 +72,6 @@ The FAQ is considered part of the official project specification. In cases of am
 </td>
 </tr>
 </table>
-<a id="1"></a>
 <div style="border-top: 8px solid black; margin: 20px 0;"></div>
 
 # 🧠 1.0 Project Overview & Objective
