@@ -1,7 +1,7 @@
 # 🧠  CSE 5140 – Computational Intelligence Project
 
 <p align="center">
-<img src="homePageLink.png" width="900"> 
+<img src="https://github.com/Lettie-a-code/CSE-5120_Homework_2_codes_files/blob/main/homePageLink.png"> 
 
 ##Team 2 Home Page
 
