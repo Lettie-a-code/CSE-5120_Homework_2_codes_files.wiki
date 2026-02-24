@@ -1,5 +1,8 @@
 # 🧠  CSE 5140 – Computational Intelligence Project
 
+<p align="center">
+<img src="homePageLink.png" width="900"> 
+
 ##Team 2 Home Page
 
 Welcome to the official Team 2 project workspace for **CSE 5140 – Computational Intelligence.**
