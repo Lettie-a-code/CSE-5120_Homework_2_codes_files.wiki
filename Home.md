@@ -32,8 +32,8 @@ Goal: Predict **trip duration (in minutes).**
 - Use a 70/15/15 train/validation/test split
 - Execute final experiments on NRP JupyterHub
 
-| Phase           | Foc                        | Core Question                                                  |
-|-------------|----------------------------------------------------------|------------------------------------- |
+| Phase           | Focus                      | Core Question                                                  |
+|-------------    |----------------------------|----------------------------------------------------------------|
 | **Phase 1**     | Neural Networks            | Can a tuned NN outperform classical baselines?                 |
 | **Phase 2**     | Evolutionary Algorithms    | Can EA improve NN performance through optimization?            |
 | **Phase 3**     | Fuzzy Systems              | Can FS offer competitive results with better interpretability? |
