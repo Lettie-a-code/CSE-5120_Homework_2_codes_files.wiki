@@ -15,3 +15,9 @@ We will apply these methods to a real-world dataset and evaluate practical trade
 📄 Full Project Specification
 
 :link: [Team 2 GitHub Wiki](https://github.com/Lettie-a-code/CSE-5120_Homework_2_codes_files/wiki)
+
+🚲 Our Dataset (Team 2)
+
+**Chicago Divvy Bike Sharing Dataset**
+
+Goal: Predict **trip duration (in minutes).**
