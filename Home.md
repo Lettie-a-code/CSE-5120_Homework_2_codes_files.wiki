@@ -21,3 +21,22 @@ We will apply these methods to a real-world dataset and evaluate practical trade
 **Chicago Divvy Bike Sharing Dataset**
 
 Goal: Predict **trip duration (in minutes).**
+
+- Use the first 1 million rows
+- Apply consistent feature engineering
+- Use a 70/15/15 train/validation/test split
+- Execute final experiments on NRP JupyterHub
+
+<html>
+<body>
+<!--StartFragment--><html><head></head><body>
+Phase | Focus | Core Question
+-- | -- | --
+Phase 1 | Neural Networks | Can a tuned NN outperform classical baselines?
+Phase 2 | Evolutionary Algorithms | Can EA improve NN performance through optimization?
+Phase 3 | Fuzzy Systems | Can FS offer competitive results with better interpretability?
+Final | Integrated Comparison | What are the real trade-offs between NN, EA, and FS?
+
+</body></html><!--EndFragment-->
+</body>
+</html>
