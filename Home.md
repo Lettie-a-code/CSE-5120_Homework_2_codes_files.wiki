@@ -3,7 +3,7 @@
 <p align="center">
 <img src="https://github.com/Lettie-a-code/CSE-5120_Homework_2_codes_files/blob/main/homePageLink.png"> 
 
-----
+---
 
 ##Team 2 Home Page
 
