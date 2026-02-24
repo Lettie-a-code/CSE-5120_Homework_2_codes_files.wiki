@@ -15,6 +15,13 @@ This semester-long project is the core hands-on component of the course and repr
 - Evolutionary Algorithms (EA)
 - Fuzzy Systems (FS)
 
+---
+🏆 Competition & Incentive
+
+Team 1 and Team 2 are in formal competition.
+
+Outstanding contributors on the winning team receive +10 bonus points on the project grade.
+
 We will apply these methods to a real-world dataset and evaluate practical trade-offs between accuracy, interpretability and optimation efficiency.
 
 📄 Full Project Specification
