@@ -9,3 +9,9 @@ This semester-long project is the core hands-on component of the course and repr
 - Neural Networks (NN)
 - Evolutionary Algorithms (EA)
 - Fuzzy Systems (FS
+
+We will apply these methods to a real-world dataset and evaluate practical trade-offs between:
+- Accuracy
+- Computational Cost
+- Optimization Efficiency
+- Interpretability
