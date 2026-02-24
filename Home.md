@@ -33,6 +33,8 @@ Goal: Predict **trip duration (in minutes).**
 - Use a 70/15/15 train/validation/test split
 - Execute final experiments on NRP JupyterHub
 
+---
+
 | Phase           | Focus                      | Core Question                                                  |
 |-------------    |----------------------------|----------------------------------------------------------------|
 | **Phase 1**     | Neural Networks            | Can a tuned NN outperform classical baselines?                 |
@@ -41,7 +43,7 @@ Goal: Predict **trip duration (in minutes).**
 | **Final Phase** | Integrated Comparison      | What are the real trade-offs between NN, EA, and FS?           |
 
 ---
-Final deliverables include:
+🛠 Final deliverables include:
 
 - Fully reproducible Jupyter notebooks (NRP)
 - Integrated 10–15 page final report
