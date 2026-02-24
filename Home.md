@@ -3,6 +3,8 @@
 <p align="center">
 <img src="https://github.com/Lettie-a-code/CSE-5120_Homework_2_codes_files/blob/main/homePageLink.png"> 
 
+----
+
 ##Team 2 Home Page
 
 Welcome to the official Team 2 project workspace for **CSE 5140 – Computational Intelligence.**
