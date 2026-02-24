@@ -12,6 +12,6 @@ This semester-long project is the core hands-on component of the course and repr
 
 We will apply these methods to a real-world dataset and evaluate practical trade-offs between accuracy, interpretability and optimation efficiency.
 
-:page_facing_up: Full Project Specification
+📄 Full Project Specification
 
 :link: [Team 2 GitHub Wiki](https://github.com/Lettie-a-code/CSE-5120_Homework_2_codes_files/wiki)
