@@ -15,3 +15,10 @@ If you want to work in **Data Science, AI, Analytics, Finance, Research, or Engi
 🛠 #Installation
 
 `pip install pandas`
+
+###What about multiple line boxes
+```bash
+pip install pandas
+pip install numpy
+python my_script.py
+```
