@@ -10,5 +10,8 @@ It allows you to work with structured data like
 - SQL tables
 - JSON files
 If you want to work in **Data Science, AI, Analytics, Finance, Research, or Engineering,** Panadas is essential.
+---
 
 🛠 #Installation
+
+`pip install pandas`
