@@ -52,7 +52,7 @@ Link to Lab
 
 Link to Guide
 
-:link [Team 2 GitHub Wiki](https://github.com/DrAlzahraniProjects/csusb_spring26_cse5140_team2/wiki/Guide)
+:link: [Team 2 GitHub Wiki](https://github.com/DrAlzahraniProjects/csusb_spring26_cse5140_team2/wiki/Guide)
 
 ---
  
@@ -68,7 +68,7 @@ Goal: Predict **trip duration (in minutes).**
 - Execute final experiments on NRP JupyterHub
 
 ---
-🧭 ## Project Phases
+## 🧭 Project Phases
 
 | Phase           | Focus                      | Core Question                                                  |
 |-------------    |----------------------------|----------------------------------------------------------------|
@@ -79,7 +79,7 @@ Goal: Predict **trip duration (in minutes).**
 
 ---
 
-🛠 ## Final deliverables include:
+## 🛠 Final deliverables include:
 
 - Fully reproducible Jupyter notebooks (NRP)
 - Integrated 10–15 page final report
@@ -87,7 +87,7 @@ Goal: Predict **trip duration (in minutes).**
 
 ---
 
-🏆 ## Competition & Incentive
+## 🏆 Competition & Incentive
 
 Team 1 and Team 2 are in formal competition.
 
