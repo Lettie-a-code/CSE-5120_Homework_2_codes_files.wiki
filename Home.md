@@ -15,6 +15,24 @@ This semester-long project is the core hands-on component of the course and repr
 - Evolutionary Algorithms (EA)
 - Fuzzy Systems (FS)
 
+## 🧠 Introduction 
+
+<div style="border-top: 8px solid black; margin: 20px 0;"></div>
+
+Project focuses on following concepts:  
+
+1.  Core hands-on project for CSE 5140 involving large-team collaboration.
+
+2.  Design, implement, and rigorously compare Neural Networks, Evolutionary Algorithms, and Fuzzy Systems on a real-world dataset.
+
+3.  Focus on practical challenges, evaluating trade-offs (accuracy, cost, interpretability), culminating in a demo, report, and presentation.
+
+---
+
+This hands-on team project for CSE 5140 involves designing, implementing, and comparing Neural Networks, Evolutionary Algorithms, and Fuzzy Systems using a real-world dataset. Students evaluate performance trade-offs, address practical challenges, and present their findings through a live demonstration, final report, and team presentation.
+
+---
+
 ---
 
 📄 Full Project Specification
