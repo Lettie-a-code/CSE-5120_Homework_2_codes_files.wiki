@@ -40,7 +40,7 @@ Switzerland: Springer, 2022.
 
 
 ---
-📄 ## Full Project Specification
+## 🔗Project Specification
 
 Link to Lab
 
@@ -48,11 +48,11 @@ Link to Lab
 
 ---
 
-🔗 ## Project Guide
+##  📖 Project Guide
 :link [Team 2 GitHub Wiki(https://github.com/DrAlzahraniProjects/csusb_spring26_cse5140_team2/wiki/Guide)]
 ---
-
-🚲 ## Our Dataset (Team 2)
+ 
+## 🚲 Our Dataset (Team 2)
 
 **Chicago Divvy Bike Sharing Dataset**
 
