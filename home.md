@@ -68,7 +68,7 @@ Goal: Predict **trip duration (in minutes).**
 - Execute final experiments on NRP JupyterHub
 
 ---
-🧭 ** Project Phases
+🧭 ## Project Phases
 
 | Phase           | Focus                      | Core Question                                                  |
 |-------------    |----------------------------|----------------------------------------------------------------|
@@ -78,14 +78,16 @@ Goal: Predict **trip duration (in minutes).**
 | **Final Phase** | Integrated Comparison      | What are the real trade-offs between NN, EA, and FS?           |
 
 ---
-🛠 Final deliverables include:
+
+🛠 ## Final deliverables include:
 
 - Fully reproducible Jupyter notebooks (NRP)
 - Integrated 10–15 page final report
 - Professional presentation + live demo
 
 ---
-🏆 Competition & Incentive
+
+🏆  ## Competition & Incentive
 
 Team 1 and Team 2 are in formal competition.
 
