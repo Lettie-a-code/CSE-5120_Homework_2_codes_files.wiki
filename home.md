@@ -68,6 +68,7 @@ Goal: Predict **trip duration (in minutes).**
 - Execute final experiments on NRP JupyterHub
 
 ---
+🧭 ** Project Phases
 
 | Phase           | Focus                      | Core Question                                                  |
 |-------------    |----------------------------|----------------------------------------------------------------|
