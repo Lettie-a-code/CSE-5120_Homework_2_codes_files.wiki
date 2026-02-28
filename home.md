@@ -23,20 +23,21 @@ This semester-long project is the core hands-on component of the course and repr
  
 🧬 **EA** are not fixed procedures but contain several elements that must be adapted to the optimization problem to be solved. In particular, the encoding of the candidate solution needs to be chosen with care (2, p. 255). 
  
-🌫️ **FS** address the propositions about the real world are not either true or false, rendering classical logic inadequate for reasoning with such propositions. Furthermore, most concepts used in human communication do not have crisp boundaries, rendering classical sets inadequate to represent such concepts. The main aim of fuzzy logic and fuzzy sets is to overcome the disadvantages of classical logic and classical sets (3, p. 373).
+🌫️ **FS** Learning Neural Networks, Evolutionary Algorithms, and Fuzzy Systems enables performance comparison and deeper understanding of trade-offs in accuracy, speed, adaptability, robustness, and interpretability across real-world scenarios. (3, p. 373).
 
 Citation:
-[1-3] R. Kruse, S. Mostaghim, C. Borgelt, C. Braune, and M. Steinbrecher, Computational Intelligence: A Methodological Introduction, 3rd ed.  Cham,
-Switzerland: Springer, 2022.
+[1]–[3] R. Kruse, S. Mostaghim, C. Borgelt, C. Braune, and M. Steinbrecher,
+Computational Intelligence: A Methodological Introduction, 3rd ed.
+Cham, Switzerland: Springer, 2022.
 
 ---
 ### Why Learn This?
 
-🔍 **Learning Neural Networks, Evolutionary Algorithms, and Fuzzy Systems enables performance comparison, understanding trade-offs in accuracy, speed, adaptability, robustness, and interpretability across real-world problem-solving scenarios.
+🔍 **Learning Neural Networks, Evolutionary Algorithms, and Fuzzy Systems** enables performance comparison, understanding trade-offs in accuracy, speed, adaptability, robustness, and interpretability across real-world problem-solving scenarios.
 
-⚙️ **Hands-On Practice**: Through team-based implementation, experimentation, performance evaluation, comparison of real world data sets.
+⚙️ **Hands-On Practice:** Through team-based implementation, experimentation, and performance evaluation using real-world datasets.
 
-🎯 **Learning Opportunities**:Learning Neural Networks, Evolutionary Algorithms, and Fuzzy Systems offers opportunities to develop advanced problem-solving skills, understand intelligent system design, and evaluate performance trade-offs in complex, real-world applications
+🎯 **Learning Opportunities**:The computational intelligence project offers opportunities to develop advanced problem-solving skills, understand  design, system intelligent  and evaluate performance trade-offs in complex, real-world applications
 
 
 ---
