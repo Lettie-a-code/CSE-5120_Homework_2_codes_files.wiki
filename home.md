@@ -19,11 +19,11 @@ This semester-long project is the core hands-on component of the course and repr
  
 ## 💡Overview of Neural Networks, Evolutionary Algorithms, and Fuzzy Systems
 
-🧠 **Artificial neural networks** are information processing systems, whose structure and operation principles are inspired by the nervous system and the brain of animals, and humans. They consist of a large number of fairly simple units, the so-called neurons, which are working in parallel. These neurons communicate by sending information in the form of activation signals, along directed connections, to each other (1, p. 8). 
+🧠 **NN** are information processing systems, whose structure and operation principles are inspired by the nervous system and the brain of animals, and humans. They consist of a large number of fairly simple units, the so-called neurons, which are working in parallel. These neurons communicate by sending information in the form of activation signals, along directed connections, to each other (1, p. 8). 
  
-🧬 **Evolutionary algorithms** are not fixed procedures but contain several elements that must be adapted to the optimization problem to be solved. In particular, the encoding of the candidate solution needs to be chosen with care (2, p. 255). 
+🧬 **EA** are not fixed procedures but contain several elements that must be adapted to the optimization problem to be solved. In particular, the encoding of the candidate solution needs to be chosen with care (2, p. 255). 
  
-🌫️ **Fuzzy systems** address the propositions about the real world are not either true or false, rendering classical logic inadequate for reasoning with such propositions. Furthermore, most concepts used in human communication do not have crisp boundaries, rendering classical sets inadequate to represent such concepts. The main aim of fuzzy logic and fuzzy sets is to overcome the disadvantages of classical logic and classical sets (3, p. 373).
+🌫️ **FS** address the propositions about the real world are not either true or false, rendering classical logic inadequate for reasoning with such propositions. Furthermore, most concepts used in human communication do not have crisp boundaries, rendering classical sets inadequate to represent such concepts. The main aim of fuzzy logic and fuzzy sets is to overcome the disadvantages of classical logic and classical sets (3, p. 373).
 
 Citation:
 [1-3] R. Kruse, S. Mostaghim, C. Borgelt, C. Braune, and M. Steinbrecher, Computational Intelligence: A Methodological Introduction, 3rd ed.  Cham,
@@ -40,7 +40,7 @@ Switzerland: Springer, 2022.
 
 
 ---
-## 🔗Project Specification
+## 📖Project Specification
 
 Link to Lab
 
@@ -48,7 +48,7 @@ Link to Lab
 
 ---
 
-##  📖 Project Guide
+## 📘 Project Guide
 
 Link to Guide
 
