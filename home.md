@@ -87,7 +87,7 @@ Goal: Predict **trip duration (in minutes).**
 
 ---
 
-🏆  ## Competition & Incentive
+🏆 ## Competition & Incentive
 
 Team 1 and Team 2 are in formal competition.
 
