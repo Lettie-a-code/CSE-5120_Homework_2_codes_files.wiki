@@ -122,19 +122,19 @@ Goal: Predict **trip duration (in minutes).**
 
 ###📌  Team 2 GitHub page links
 
-- 👉 -Kaggle: a collaborative platform offering datasets, machine learning competitions, notebooks, and courses
+- 👉 Kaggle: a collaborative platform offering datasets, machine learning competitions, notebooks, and courses
   [Kaggle](https://github.com/DrAlzahraniProjects/csusb_spring26_cse5140_team2/wiki/Kaggle)
 
-- 👉Neural Networks
+- 👉 Neural Networks
   [NN](https://github.com/DrAlzahraniProjects/csusb_spring26_cse5140_team2/wiki/Neural-Networks)
 
-- 👉-Pandas: an open-source Python library for data manipulation, analysis, and structured data handling
+- 👉 Pandas: an open-source Python library for data manipulation, analysis, and structured data handling
   [Pandas](https://github.com/DrAlzahraniProjects/csusb_spring26_cse5140_team2/wiki/Pandas)
 
-- 👉-Pytorch: An open-source ML framework widely used for developing and training neural networks in artificial intelligence applications
+- 👉 Pytorch: An open-source ML framework widely used for developing and training neural networks in artificial intelligence applications
   [Pytorch](https://github.com/DrAlzahraniProjects/csusb_spring26_cse5140_team2/wiki/Pytorch)
   
-- 👉-Scikit-learn: a Python toolkit providing algorithms for classification, regression, clustering, and model evaluation
+- 👉 Scikit-learn: a Python toolkit providing algorithms for classification, regression, clustering, and model evaluation
   [Scikit](https://github.com/DrAlzahraniProjects/csusb_spring26_cse5140_team2/wiki/sklearn)
 
 
