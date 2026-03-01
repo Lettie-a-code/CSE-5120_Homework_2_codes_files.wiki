@@ -45,7 +45,7 @@ Cham, Switzerland: Springer, 2022.
 
 Link to Lab
 
-:link: [Team 2 GitHub Wiki](https://github.com/DrAlzahraniProjects/csusb_spring26_cse5140_team2/wiki/Lab)
+:link: [Team 2 GitHub Wiki Lab](https://github.com/DrAlzahraniProjects/csusb_spring26_cse5140_team2/wiki/Lab)
 
 ---
 
@@ -53,7 +53,7 @@ Link to Lab
 
 Link to Guide
 
-:link: [Team 2 GitHub Wiki](https://github.com/DrAlzahraniProjects/csusb_spring26_cse5140_team2/wiki/Guide)
+:link: [Team 2 GitHub Wiki Guide](https://github.com/DrAlzahraniProjects/csusb_spring26_cse5140_team2/wiki/Guide)
 
 ---
  
@@ -95,3 +95,42 @@ Team 1 and Team 2 are in formal competition.
 Outstanding contributors on the winning team receive +10 bonus points on the project grade.
 
 We will apply these methods to a real-world dataset and evaluate practical trade-offs between accuracy, interpretability and optimation efficiency.
+
+---
+##Development Resources
+---
+📌 Support External Platforms
+
+👉 NRP user documentation:
+:link: [NRP link](https://nrp.ai/documentation/)
+
+👉 Pytorch environment guidelines
+:link: [Pytorch](https://github.com/nrp-nautilus/NRP-Winter2026-Training)
+ — Training materials that also include contact info and how to get help
+
+👉 Official Git documentation provides installation instructions for Windows, macOS, and Linux
+:link: [Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
+
+👉 Collaborative workspace for team coordination and project communication
+:link: [Microsoft Teams](https://teams.microsoft.com/dl/launcher/launcher.html?url=%2F_%23%2Fl%2Fchannel%2F19%3APcy4cyPJTK7yoU4m6THQoroMXldOt--gay1tlHrjhMA1%40thread.tacv2%2FGeneral%3FgroupId%3Db384adc3-3c8f-4fb9-9394-19f9001b310f%26tenantId%3Dd73b9eaa-07c9-47c4-a6ce-f13bee0e8117&type=channel&deeplinkId=70561868-7fcf-4f82-ade4-492c032d76ba&directDl=true&msLaunch=true&enableMobilePage=true&suppressPrompt=true)
+---
+📌  Team 2 GitHub page links
+
+👉 Kaggle – A collaborative platform offering datasets, machine learning competitions, notebooks, and courses
+:link: [Kaggle](https://github.com/DrAlzahraniProjects/csusb_spring26_cse5140_team2/wiki/Kaggle)
+
+👉Neural Networks
+:link: [NN](https://github.com/DrAlzahraniProjects/csusb_spring26_cse5140_team2/wiki/Neural-Networks)
+
+👉Pandas - An open-source Python library for data manipulation, analysis, and structured data handling
+:link: [Pandas](https://github.com/DrAlzahraniProjects/csusb_spring26_cse5140_team2/wiki/Pandas)
+
+👉Pytorch - An open-source ML framework widely used for developing and training neural networks in artificial intelligence applications
+:link: [Pytorch](https://github.com/DrAlzahraniProjects/csusb_spring26_cse5140_team2/wiki/Pytorch)
+  
+👉Scikit-learn – A Python toolkit providing algorithms for classification, regression, clustering, and model evaluation
+:link: [Scikit](https://github.com/DrAlzahraniProjects/csusb_spring26_cse5140_team2/wiki/sklearn)
+
+
+
+
