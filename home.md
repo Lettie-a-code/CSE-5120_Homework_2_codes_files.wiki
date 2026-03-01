@@ -97,7 +97,7 @@ Outstanding contributors on the winning team receive +10 bonus points on the pro
 We will apply these methods to a real-world dataset and evaluate practical trade-offs between accuracy, interpretability and optimation efficiency.
 
 ---
-##Development Resources
+## 📌 Development Resources
 ---
 📌 Support External Platforms
 
@@ -107,7 +107,7 @@ We will apply these methods to a real-world dataset and evaluate practical trade
 👉 Pytorch environment guidelines
 :link: [Pytorch](https://github.com/nrp-nautilus/NRP-Winter2026-Training)
 
- —  Training materials that also include contact info and how to get help
+ —  Training materials that also include contact information for technical support.
 
 👉 Official Git documentation provides installation instructions for Windows, macOS, and Linux
 :link: [Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
