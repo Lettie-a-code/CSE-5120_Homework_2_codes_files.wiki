@@ -92,20 +92,20 @@ Goal: Predict **trip duration (in minutes).**
 
 ## 🏆 Competition & Incentive
 
-Team 1 and Team 2 are in formal competition.
+- Team 1 and Team 2 are in formal competition.
 
-Outstanding contributors on the winning team receive +10 bonus points on the project grade.
+- Outstanding contributors on the winning team receive +10 bonus points on the project grade.
 
-We will apply these methods to a real-world dataset and evaluate practical trade-offs between accuracy, interpretability and optimation efficiency.
+- We will apply these methods to a real-world dataset and evaluate practical trade-offs between accuracy, interpretability and optimation efficiency.
 
 ---
 ## 📌 Development Resources
 ---
 
-📌 Support External Platforms
+### 📌 Support External Platforms
 
 - 👉 NRP user documentation:
- :link:[NRP](https://nrp.ai/documentation/)
+ ::[NRP](https://nrp.ai/documentation/)
 
 - 👉 Pytorch environment guidelines
 :link: [Pytorch](https://github.com/nrp-nautilus/NRP-Winter2026-Training)
