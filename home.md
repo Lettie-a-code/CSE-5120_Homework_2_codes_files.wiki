@@ -19,11 +19,11 @@ This semester-long project is the core hands-on component of the course and repr
  
 ## 💡Overview of Neural Networks, Evolutionary Algorithms, and Fuzzy Systems
 
-🧠 Neural Networks (NN) are information processing systems, whose structure and operation principles are inspired by the nervous system and the brain of animals, and humans. They consist of a large number of fairly simple units, the so-called neurons, which are working in parallel. These neurons communicate by sending information in the form of activation signals, along directed connections, to each other (1, p. 8). 
+🧠 **Neural Networks (NN)** are information processing systems, whose structure and operation principles are inspired by the nervous system and the brain of animals, and humans. They consist of a large number of fairly simple units, the so-called neurons, which are working in parallel. These neurons communicate by sending information in the form of activation signals, along directed connections, to each other (1, p. 8). 
  
-🧬 Evolutionary Algorithms (EA) are not fixed procedures but contain several elements that must be adapted to the optimization problem to be solved. In particular, the encoding of the candidate solution needs to be chosen with care (2, p. 255). 
+🧬 **Evolutionary Algorithms (EA)** are not fixed procedures but contain several elements that must be adapted to the optimization problem to be solved. In particular, the encoding of the candidate solution needs to be chosen with care (2, p. 255). 
  
-🌫️  Fuzzy Systems (FS) address reasoning under uncertainty, where propositions are not strictly true or false. Fuzzy logic extends classical logic by allowing graded membership and approximate reasoning (3, p. 373).
+🌫️  **Fuzzy Systems (FS)** address reasoning under uncertainty, where propositions are not strictly true or false. Fuzzy logic extends classical logic by allowing graded membership and approximate reasoning (3, p. 373).
 
 Citation:
 [1]–[3] R. Kruse, S. Mostaghim, C. Borgelt, C. Braune, and M. Steinbrecher,
@@ -101,7 +101,7 @@ We will apply these methods to a real-world dataset and evaluate practical trade
 📌 Support External Platforms
 
 👉 NRP user documentation:
-🔗 :link:(https://nrp.ai/documentation/)
+ :link:(https://nrp.ai/documentation/)
 
 👉 Pytorch environment guidelines
 :link: [Pytorch](https://github.com/nrp-nautilus/NRP-Winter2026-Training)
