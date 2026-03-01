@@ -82,7 +82,7 @@ Goal: Predict **trip duration (in minutes).**
 
 ---
 
-## 🛠 Final deliverables include:
+## 🛠 Final Deliverables Include:
 
 - Fully reproducible Jupyter notebooks (NRP)
 - Integrated 10–15 page final report
@@ -120,7 +120,7 @@ Goal: Predict **trip duration (in minutes).**
 
 ---
 
-### 📌  Team 2 GitHub page links
+### 📌  Team 2 GitHub Page Links
 
 - 👉 Kaggle: a collaborative platform offering datasets, machine learning competitions, notebooks, and courses
   [Kaggle](https://github.com/DrAlzahraniProjects/csusb_spring26_cse5140_team2/wiki/Kaggle)
