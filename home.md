@@ -120,7 +120,7 @@ Goal: Predict **trip duration (in minutes).**
 
 ---
 
-###📌  Team 2 GitHub page links
+### 📌  Team 2 GitHub page links
 
 - 👉 Kaggle: a collaborative platform offering datasets, machine learning competitions, notebooks, and courses
   [Kaggle](https://github.com/DrAlzahraniProjects/csusb_spring26_cse5140_team2/wiki/Kaggle)
