@@ -106,13 +106,15 @@ We will apply these methods to a real-world dataset and evaluate practical trade
 
 👉 Pytorch environment guidelines
 :link: [Pytorch](https://github.com/nrp-nautilus/NRP-Winter2026-Training)
- — Training materials that also include contact info and how to get help
+
+ —  Training materials that also include contact info and how to get help
 
 👉 Official Git documentation provides installation instructions for Windows, macOS, and Linux
 :link: [Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
 
 👉 Collaborative workspace for team coordination and project communication
 :link: [Microsoft Teams](https://teams.microsoft.com/dl/launcher/launcher.html?url=%2F_%23%2Fl%2Fchannel%2F19%3APcy4cyPJTK7yoU4m6THQoroMXldOt--gay1tlHrjhMA1%40thread.tacv2%2FGeneral%3FgroupId%3Db384adc3-3c8f-4fb9-9394-19f9001b310f%26tenantId%3Dd73b9eaa-07c9-47c4-a6ce-f13bee0e8117&type=channel&deeplinkId=70561868-7fcf-4f82-ade4-492c032d76ba&directDl=true&msLaunch=true&enableMobilePage=true&suppressPrompt=true)
+
 ---
 📌  Team 2 GitHub page links
 
