@@ -23,7 +23,7 @@ This semester-long project is the core hands-on component of the course and repr
  
 🧬 **EA** are not fixed procedures but contain several elements that must be adapted to the optimization problem to be solved. In particular, the encoding of the candidate solution needs to be chosen with care (2, p. 255). 
  
-🌫️ **FS** Learning Neural Networks, Evolutionary Algorithms, and Fuzzy Systems enables performance comparison and deeper understanding of trade-offs in accuracy, speed, adaptability, robustness, and interpretability across real-world scenarios. (3, p. 373).
+🌫️ **FS** address reasoning under uncertainty, where propositions are not strictly true or false. Fuzzy logic extends classical logic by allowing graded membership and approximate reasoning (3, p. 373).
 
 Citation:
 [1]–[3] R. Kruse, S. Mostaghim, C. Borgelt, C. Braune, and M. Steinbrecher,
@@ -35,10 +35,9 @@ Cham, Switzerland: Springer, 2022.
 
 🔍 **Learning Neural Networks, Evolutionary Algorithms, and Fuzzy Systems** enables performance comparison, understanding trade-offs in accuracy, speed, adaptability, robustness, and interpretability across real-world problem-solving scenarios.
 
-⚙️ **Hands-On Practice:** Through team-based implementation, experimentation, and performance evaluation using real-world datasets.
+⚙️ **Hands-On Practice:** Students engage in team-based implementation, experimentation, and performance evaluation using real-world datasets.
 
-🎯 **Learning Opportunities**:The computational intelligence project offers opportunities to develop advanced problem-solving skills, understand  design, system intelligent  and evaluate performance trade-offs in complex, real-world applications
-
+🎯 **Learning Opportunities:**Learning Opportunities: This project develops advanced problem-solving skills, strengthens understanding of intelligent system design, and supports evaluation of performance trade-offs in complex real-world applications.
 
 ---
 ## 📖Project Specification
@@ -102,6 +101,7 @@ We will apply these methods to a real-world dataset and evaluate practical trade
 📌 Support External Platforms
 
 👉 NRP user documentation:
+🔗 NRP User Documentation
 :link: [NRP link](https://nrp.ai/documentation/)
 
 👉 Pytorch environment guidelines
