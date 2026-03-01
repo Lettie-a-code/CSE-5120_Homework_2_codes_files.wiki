@@ -100,36 +100,36 @@ We will apply these methods to a real-world dataset and evaluate practical trade
 ---
 📌 Support External Platforms
 
-👉 NRP user documentation:
- :link:(https://nrp.ai/documentation/)
+👉 -NRP user documentation:
+ :link:[NRP](https://nrp.ai/documentation/)
 
-👉 Pytorch environment guidelines
+👉 -Pytorch environment guidelines
 :link: [Pytorch](https://github.com/nrp-nautilus/NRP-Winter2026-Training)
 
  —  Training materials that also include contact information for technical support.
 
-👉 Official Git documentation provides installation instructions for Windows, macOS, and Linux
+👉 -Official Git documentation provides installation instructions for Windows, macOS, and Linux
 :link: [Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
 
-👉 Collaborative workspace for team coordination and project communication
+👉 -Collaborative workspace for team coordination and project communication
 :link: [Microsoft Teams](https://teams.microsoft.com/dl/launcher/launcher.html?url=%2F_%23%2Fl%2Fchannel%2F19%3APcy4cyPJTK7yoU4m6THQoroMXldOt--gay1tlHrjhMA1%40thread.tacv2%2FGeneral%3FgroupId%3Db384adc3-3c8f-4fb9-9394-19f9001b310f%26tenantId%3Dd73b9eaa-07c9-47c4-a6ce-f13bee0e8117&type=channel&deeplinkId=70561868-7fcf-4f82-ade4-492c032d76ba&directDl=true&msLaunch=true&enableMobilePage=true&suppressPrompt=true)
 
 ---
 📌  Team 2 GitHub page links
 
-👉 Kaggle – A collaborative platform offering datasets, machine learning competitions, notebooks, and courses
+👉 -Kaggle: a collaborative platform offering datasets, machine learning competitions, notebooks, and courses
 :link: [Kaggle](https://github.com/DrAlzahraniProjects/csusb_spring26_cse5140_team2/wiki/Kaggle)
 
 👉Neural Networks
 :link: [NN](https://github.com/DrAlzahraniProjects/csusb_spring26_cse5140_team2/wiki/Neural-Networks)
 
-👉Pandas - An open-source Python library for data manipulation, analysis, and structured data handling
+👉-Pandas: an open-source Python library for data manipulation, analysis, and structured data handling
 :link: [Pandas](https://github.com/DrAlzahraniProjects/csusb_spring26_cse5140_team2/wiki/Pandas)
 
-👉Pytorch - An open-source ML framework widely used for developing and training neural networks in artificial intelligence applications
+👉-Pytorch: An open-source ML framework widely used for developing and training neural networks in artificial intelligence applications
 :link: [Pytorch](https://github.com/DrAlzahraniProjects/csusb_spring26_cse5140_team2/wiki/Pytorch)
   
-👉Scikit-learn – A Python toolkit providing algorithms for classification, regression, clustering, and model evaluation
+👉-Scikit-learn: a Python toolkit providing algorithms for classification, regression, clustering, and model evaluation
 :link: [Scikit](https://github.com/DrAlzahraniProjects/csusb_spring26_cse5140_team2/wiki/sklearn)
 
 
