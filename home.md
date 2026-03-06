@@ -87,7 +87,7 @@ Goal: Predict **trip duration (in minutes).**
 **Flow Chart**
 
 <p align="center">
-<img src="https://github.com/Lettie-a-code/CSE-5120_Homework_2_codes_files/blob/main/_evolutionary%20algorithm.png"> 
+<"https://github.com/Lettie-a-code/CSE-5120_Homework_2_codes_files/blob/main/formatImage3.png"> 
 
 ## 🛠 Final Deliverables Include:
 
