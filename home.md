@@ -82,6 +82,10 @@ Goal: Predict **trip duration (in minutes).**
 
 ---
 
+## 🧬Evolutionary Algorithms (EA)
+
+**Flow Chart**
+
 ## 🛠 Final Deliverables Include:
 
 - Fully reproducible Jupyter notebooks (NRP)
