@@ -14,7 +14,9 @@ This semester-long project is the core hands-on component of the course and repr
 - **🧠Neural Networks (NN)**
 
 - **🧬Evolutionary Algorithms (EA)**
-
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Lettie-a-code/CSE-5120_Homework_2_codes_files/main/eaFlowchart.jpg" width="768">
+</p>
 - **🌫️Fuzzy Systems (FS)**
 
 ---
