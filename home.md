@@ -89,11 +89,8 @@ Goal: Predict **trip duration (in minutes).**
 **Flow Chart**
 
 <p align="center">
-  <img 
-    src="https://github.com/Lettie-a-code/CSE-5120_Homework_2_codes_files/blob/main/ea_algorithm_rev.png"
-    style="width:8in; height:11in;">
-</p> 
-
+  <img src="https://raw.githubusercontent.com/Lettie-a-code/CSE-5120_Homework_2_codes_files/main/ea_algorithm_rev.png" width="768">
+</p>
 ## 🛠 Final Deliverables Include:
 
 - Fully reproducible Jupyter notebooks (NRP)
