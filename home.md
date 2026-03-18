@@ -1,4 +1,4 @@
-# 🧠  CSE 5140 – Computational Intelligence Project
+# 🧠  Optical Character Recognition **(OCR)** on Android using Google ML Kit
 
 <p align="center">
 <img src="https://github.com/Lettie-a-code/CSE-5120_Homework_2_codes_files/blob/main/homePageLink.png"> 
