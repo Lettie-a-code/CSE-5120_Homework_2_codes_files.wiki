@@ -1,8 +1,9 @@
 # 🧠  Optical Character Recognition on Android using Google ML Kit
 
 <p align="center">
-<img src="https://github.com/Lettie-a-code/CSE-5120_Homework_2_codes_files/blob/main/AndriodPhone.png"> 
+  <img src="https://github.com/Lettie-a-code/CSE-5120_Homework_2_codes_files/blob/main/AndriodPhone.png" width="50%">
 </p>
+
 ---
 
 ## Home Page
