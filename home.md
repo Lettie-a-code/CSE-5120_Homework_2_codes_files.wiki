@@ -1,8 +1,8 @@
-# 🧠  Optical Character Recognition **(OCR)** on Android using Google ML Kit
+# 🧠  Optical Character Recognition on Android using Google ML Kit
 
 <p align="center">
 <img src="https://github.com/Lettie-a-code/CSE-5120_Homework_2_codes_files/blob/main/AndriodPhone.png"> 
-
+</p>
 ---
 
 ## Home Page
@@ -27,13 +27,13 @@ This application was developed for a Software Engineering Class **(CSE 4500)** c
 4. Structured Android architecture
 ---
 
-### Why Learn This?
+### Why Learn Google ML kit and OCRs?
 
-- 🔍 **Learning Neural Networks, Evolutionary Algorithms, and Fuzzy Systems:** enables performance comparison, understanding trade-offs in accuracy, speed, adaptability, robustness, and interpretability across real-world problem-solving scenarios.
+- 🔍 ML Kit **abstracts** the complexities of machine learning, allowing developers to build rich user experiences with ready-to-use APIs.
 
-- ⚙️ **Hands-On Practice:** students engage in team-based implementation, experimentation, and performance evaluation using real-world datasets.
+- ⏰ Most ML kit processing occurs on the device.  Offering **real-time** performance due to zero network latency,
 
-- 🎯 **Learning Opportunities:** this project develops advanced problem-solving skills, strengthens understanding of intelligent system design, and supports evaluation of performance trade-offs in complex real-world applications.
+- 🎯 Google ML kit offers a variety of pre-trained models for common mobile use cases in **vision** and **natural language** processing.
 
 ---
 
@@ -41,20 +41,22 @@ This application was developed for a Software Engineering Class **(CSE 4500)** c
 <tr>
 <td style="vertical-align: top; text-align: left; width: 50%; font-size: 18px;">
 
-### Phases:
+### Steps:
 
-1. 🧠 On-device OCR using Google ML kit
+1. 💻 Camera initialization
 
-2. 📦 Camera integration using CameraX  
+2. 🖥️ Image capture  
 
-3. 🔧 Real time mobile image capture
+3. 🔧 InputImage Conversion
 
-4. 🗄️Structured Android architecture
+4. 🛠️ Text Processing
+
+5. 🖥️ Display Results
 
 </td>
 <td style="text-align: center; width: 50%; font-size: 18px;">
 
-### Chatbot Flowchart Diagram
+### OCR Implementation Milestones
 
 <img src="https://github.com/Lettie-a-code/CSE-5120_Homework_2_codes_files/blob/main/OCR_implementationSteps.png" alt="OCR implementation steps" width="400">
 
