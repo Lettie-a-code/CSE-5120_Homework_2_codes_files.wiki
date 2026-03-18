@@ -22,7 +22,9 @@ This application was developed for a Software Engineering Class **(CSE 4500)** c
 **This project demonstrates:**
 
 1. On-device OCR using Google ML Kit
-2. Camera
+2. Camera integration using CameraX
+3. Real-time mobile image capture
+4. Structured Android architecture
 ---
 
 ### Why Learn This?
