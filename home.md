@@ -56,7 +56,7 @@ This application was developed for a Software Engineering Class **(CSE 4500)** c
 
 ### Chatbot Flowchart Diagram
 
-<img src="https:https://github.com/Lettie-a-code/CSE-5120_Homework_2_codes_files/blob/main/OCR_implementationSteps.png" alt="OCR implementation steps" width="400">
+<img src="https://github.com/Lettie-a-code/CSE-5120_Homework_2_codes_files/blob/main/OCR_implementationSteps.png" alt="OCR implementation steps" width="400">
 
 </td>
 </tr>
