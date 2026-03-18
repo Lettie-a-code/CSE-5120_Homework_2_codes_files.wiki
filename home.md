@@ -41,17 +41,20 @@ This application was developed for a Software Engineering Class **(CSE 4500)** c
 
 ### Phases:
 
-1. [🧠 On-device OCR using Google ML kit
-2. [📦 Camera integration using CameraX  
-3. [🔧 Real time mobile image capture
-4. [🗄️Structured Android architecture
+1. 🧠 On-device OCR using Google ML kit
+
+2. 📦 Camera integration using CameraX  
+
+3. 🔧 Real time mobile image capture
+
+4. 🗄️Structured Android architecture
 
 </td>
 <td style="text-align: center; width: 50%; font-size: 18px;">
 
 ### Chatbot Flowchart Diagram
 
-<img src="https://github.com/Lettie-a-code/CSE_5120_HW2/blob/main/image%20of%20project.png" alt="Chatbot Flowchart" width="400">
+<img src="https:https://github.com/Lettie-a-code/CSE-5120_Homework_2_codes_files/blob/main/OCR_implementationSteps.png" alt="OCR implementation steps" width="400">
 
 </td>
 </tr>
