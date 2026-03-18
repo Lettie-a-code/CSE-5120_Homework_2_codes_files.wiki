@@ -34,11 +34,28 @@ This application was developed for a Software Engineering Class **(CSE 4500)** c
 - 🎯 **Learning Opportunities:** this project develops advanced problem-solving skills, strengthens understanding of intelligent system design, and supports evaluation of performance trade-offs in complex real-world applications.
 
 ---
-## 📖Project Specification
 
-Link to Lab
+<table style="width: 100%;">
+<tr>
+<td style="vertical-align: top; text-align: left; width: 50%; font-size: 18px;">
 
-:link: [Team 2 GitHub Wiki Lab](https://github.com/DrAlzahraniProjects/csusb_spring26_cse5140_team2/wiki/Lab)
+### Phases:
+
+1. [🧠 On-device OCR using Google ML kit
+2. [📦 Camera integration using CameraX  
+3. [🔧 Real time mobile image capture
+4. [🗄️Structured Android architecture
+
+</td>
+<td style="text-align: center; width: 50%; font-size: 18px;">
+
+### Chatbot Flowchart Diagram
+
+<img src="https://github.com/Lettie-a-code/CSE_5120_HW2/blob/main/image%20of%20project.png" alt="Chatbot Flowchart" width="400">
+
+</td>
+</tr>
+</table>
 
 ---
 
