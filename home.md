@@ -28,7 +28,7 @@ This application was developed as part of a Software Engineering course **(CSE 4
 4. Structured Android architecture
 ---
 
-### Why Learn Google ML kit and OCRs?
+### Why Use Google ML Kit for OCR?
 
 - 🔍 ML Kit **abstracts** the complexities of machine learning, allowing developers to build rich user experiences with ready-to-use APIs.
 
@@ -42,7 +42,7 @@ This application was developed as part of a Software Engineering course **(CSE 4
 <tr>
 <td style="vertical-align: top; text-align: left; width: 50%; font-size: 18px;">
 
-### Steps:
+### The OCR pipeline consists of the following stages:
 
 1. 💻 Camera initialization
 
@@ -74,13 +74,15 @@ This application was developed as part of a Software Engineering course **(CSE 4
 
 ---
 ### 📌App Installed on Android Device
-
+The application was successfully deployed and installed on a physical Android device.
 <p align="center">
    <img src="https://github.com/Lettie-a-code/CSE-5120_Homework_2_codes_files/blob/main/images/appInstalled_on_Android.png" width="40%">
 </p>
 
+
 ---
 ### 📌 OCR Output on Device
+The system successfully detects and displays text captured from the camera input. For example, the phrase "HELLO WORLD" was partiallyy recognized and rendered in the application interface
 
 <p align="center">
   <img src="https://github.com/Lettie-a-code/CSE-5120_Homework_2_codes_files/blob/main/images/imageCaptured.png" width="40%">
@@ -90,6 +92,8 @@ This application was developed as part of a Software Engineering course **(CSE 4
 
 ### 📌Logcat Output Showing OCR Result
 
+Logcat output confirms that the OCR process executes correctly, with recognized text being processed through the ML Kit pipeline.
+
 <p align="center">
   <img src="https://github.com/Lettie-a-code/CSE-5120_Homework_2_codes_files/blob/main/images/LogCat_view.png" width="60%">
 </p>
@@ -98,4 +102,8 @@ This application was developed as part of a Software Engineering course **(CSE 4
 
 # 🎤 What is next for the OCR application?
 
-- Quality Assurance test for character and digit recognition. 
+- Conduct quality assurance testing for improved character and digit recognition accuracy
+
+-  Evaluate performance under varying lighting and image conditions
+
+-  Enhance UI/UX for better user interaction
