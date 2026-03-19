@@ -67,124 +67,27 @@ This application was developed for a Software Engineering Class **(CSE 4500)** c
 
 ---
 
-## 📘 Project Guide
+## 📘 Progress
 
-Link to Guide
+## Results
 
-:link: [Team 2 GitHub Wiki Guide](https://github.com/DrAlzahraniProjects/csusb_spring26_cse5140_team2/wiki/Guide)
-
----
- 
-## 🚲 Our Dataset (Team 2)
-
-**Chicago Divvy Bike Sharing Dataset**
-
-Goal: Predict **trip duration (in minutes).**
-
-- Use the first 1 million rows
-- Apply consistent feature engineering
-- Use a 70/15/15 train/validation/test split
-- Execute final experiments on NRP JupyterHub
-
----
-## 🧭 Project Phases
-
-| Phase           | Focus                      | Core Question                                                  |
-|-------------    |----------------------------|----------------------------------------------------------------|
-| **Phase 1**     | Neural Networks            | Can a tuned NN outperform classical baselines?                 |
-| **Phase 2**     | Evolutionary Algorithms    | Can EA improve NN performance through optimization?            |
-| **Phase 3**     | Fuzzy Systems              | Can FS offer competitive results with better interpretability? |
-| **Final Phase** | Integrated Comparison      | What are the real trade-offs between NN, EA, and FS?           |
-
----
-
-## 🧬Evolutionary Algorithms (EA)
-
-**Flow Chart**
-
+### GitHub Page Overview
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Lettie-a-code/CSE-5120_Homework_2_codes_files/main/ea_algorithm_rev.png" style="max-width:100%; height:auto;">
+  <img src="images/wiki.png" width="60%">
 </p>
 
-## 🛠 Final Deliverables Include:
-
-- Fully reproducible Jupyter notebooks (NRP)
-- Integrated 10–15 page final report
-- Professional presentation + live demo
-
----
-
-## 🏆 Competition & Incentive
-
-- Team 1 and Team 2 are in formal competition.
-
-- Outstanding contributors on the winning team receive +10 bonus points on the project grade.
-
-- We will apply these methods to a real-world dataset and evaluate practical trade-offs between accuracy, interpretability and optimation efficiency.
-
----
-## 📌 Development Resources
----# 🧠  CSE 5140 – Computational Intelligence Project
-
+### Logcat Output Showing OCR Result
 <p align="center">
-<img src="https://github.com/Lettie-a-code/CSE-5120_Homework_2_codes_files/blob/main/homePageLink.png"> 
+  <img src="images/logcat.png" width="60%">
+</p>
 
----
+### OCR Output on Device
+<p align="center">
+  <img src="images/capture.png" width="40%">
+</p>
 
-
-
-### 📌  Team 2 GitHub Page Links
-
-- 👉 Kaggle: a collaborative platform offering datasets, machine learning competitions, notebooks, and courses
-  [Kaggle](https://github.com/DrAlzahraniProjects/csusb_spring26_cse5140_team2/wiki/Kaggle)
-
-- 👉 Neural Networks
-  [NN](https://github.com/DrAlzahraniProjects/csusb_spring26_cse5140_team2/wiki/Neural-Networks)
-
-- 👉 Pandas: an open-source Python library for data manipulation, analysis, and structured data handling
-  [Pandas](https://github.com/DrAlzahraniProjects/csusb_spring26_cse5140_team2/wiki/Pandas)
-
-- 👉 Pytorch: An open-source ML framework widely used for developing and training neural networks in artificial intelligence applications
-  [Pytorch](https://github.com/DrAlzahraniProjects/csusb_spring26_cse5140_team2/wiki/Pytorch)
-  
-- 👉 Scikit-learn: a Python toolkit providing algorithms for classification, regression, clustering, and model evaluation
-  [Scikit](https://github.com/DrAlzahraniProjects/csusb_spring26_cse5140_team2/wiki/sklearn)
-
-### 📌 External Support Platforms
-
-- 👉 NRP user documentation:
- [NRP](https://nrp.ai/documentation/)
-
-- 👉 Pytorch environment guidelines
- [Pytorch](https://github.com/nrp-nautilus/NRP-Winter2026-Training)
-
- —  Training materials that also include contact information for technical support.
-
-- 👉 -Official Git documentation provides installation instructions for Windows, macOS, and Linux
-   [Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
-
-- 👉 -Collaborative workspace for team coordination and project communication
-  [Microsoft Teams](https://teams.microsoft.com/dl/launcher/launcher.html?url=%2F_%23%2Fl%2Fchannel%2F19%3APcy4cyPJTK7yoU4m6THQoroMXldOt--gay1tlHrjhMA1%40thread.tacv2%2FGeneral%3FgroupId%3Db384adc3-3c8f-4fb9-9394-19f9001b310f%26tenantId%3Dd73b9eaa-07c9-47c4-a6ce-f13bee0e8117&type=channel&deeplinkId=70561868-7fcf-4f82-ade4-492c032d76ba&directDl=true&msLaunch=true&enableMobilePage=true&suppressPrompt=true)
-
----
-
-### 📌  Team 2 GitHub Page Links
-
-- 👉 Kaggle: a collaborative platform offering datasets, machine learning competitions, notebooks, and courses
-  [Kaggle](https://github.com/DrAlzahraniProjects/csusb_spring26_cse5140_team2/wiki/Kaggle)
-
-- 👉 Neural Networks
-  [NN](https://github.com/DrAlzahraniProjects/csusb_spring26_cse5140_team2/wiki/Neural-Networks)
-
-- 👉 Pandas: an open-source Python library for data manipulation, analysis, and structured data handling
-  [Pandas](https://github.com/DrAlzahraniProjects/csusb_spring26_cse5140_team2/wiki/Pandas)
-
-- 👉 Pytorch: An open-source ML framework widely used for developing and training neural networks in artificial intelligence applications
-  [Pytorch](https://github.com/DrAlzahraniProjects/csusb_spring26_cse5140_team2/wiki/Pytorch)
-  
-- 👉 Scikit-learn: a Python toolkit providing algorithms for classification, regression, clustering, and model evaluation
-  [Scikit](https://github.com/DrAlzahraniProjects/csusb_spring26_cse5140_team2/wiki/sklearn)
-
-
-
+### App Installed on Android Device
+<p align="center">
+  <img src="images/app.png" width="40%">
+</p>
 
