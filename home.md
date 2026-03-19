@@ -73,7 +73,7 @@ This application was developed as part of a Software Engineering course **(CSE 4
 ## 🎤 Results
 
 ---
-### 📌 📌App Installed on Android Device
+### 📌App Installed on Android Device
 
 <p align="center">
    <img src="https://github.com/Lettie-a-code/CSE-5120_Homework_2_codes_files/blob/main/images/appInstalled_on_Android.png" width="40%">
