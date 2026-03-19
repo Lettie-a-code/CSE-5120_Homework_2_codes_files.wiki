@@ -75,20 +75,20 @@ This application was developed for a Software Engineering Class **(CSE 4500)** c
 ---
 ### App Installed on Android Device
 <p align="center">
-  <img src="images/appInstalled_on_Android.png" width="40%">
+   <img src="" width="40%">
 </p>
 
 ---
 ### OCR Output on Device
 <p align="center">
-  <img src="images/imageCaptured.png" width="40%">
+  <img src="" width="40%">
 </p>
 
 ---
 
 ### Logcat Output Showing OCR Result
 <p align="center">
-  <img src="images/LogCat_view.png" width="60%">
+  <img src="" width="60%">
 </p>
  
 ---
