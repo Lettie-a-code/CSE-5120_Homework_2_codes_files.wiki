@@ -67,31 +67,35 @@ This application was developed as part of a Software Engineering course **(CSE 4
 
 ---
 
-## 📘 Progress
+# 📘 Progress
 ---
 
-## Results
+## 🎤 Results
 
 ---
-### App Installed on Android Device
+### 📌 📌App Installed on Android Device
+
 <p align="center">
    <img src="https://github.com/Lettie-a-code/CSE-5120_Homework_2_codes_files/blob/main/images/appInstalled_on_Android.png" width="40%">
 </p>
 
 ---
-### OCR Output on Device
+### 📌 OCR Output on Device
+
 <p align="center">
   <img src="https://github.com/Lettie-a-code/CSE-5120_Homework_2_codes_files/blob/main/images/imageCaptured.png" width="40%">
 </p>
 
 ---
 
-### Logcat Output Showing OCR Result
+### 📌Logcat Output Showing OCR Result
+
 <p align="center">
   <img src="https://github.com/Lettie-a-code/CSE-5120_Homework_2_codes_files/blob/main/images/LogCat_view.png" width="60%">
 </p>
  
 ---
 
-#What is next for the OCR application?
-- Quality Assurance test for character and digit recognition.
+# What is next for the OCR application?
+
+- Quality Assurance test for character and digit recognition. 
