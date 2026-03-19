@@ -68,26 +68,27 @@ This application was developed for a Software Engineering Class **(CSE 4500)** c
 ---
 
 ## 📘 Progress
+---
 
 ## Results
 
-### GitHub Page Overview
-<p align="center">
-  <img src="images/wiki.png" width="60%">
-</p>
-
-### Logcat Output Showing OCR Result
-<p align="center">
-  <img src="images/logcat.png" width="60%">
-</p>
-
-### OCR Output on Device
-<p align="center">
-  <img src="images/capture.png" width="40%">
-</p>
-
+---
 ### App Installed on Android Device
 <p align="center">
   <img src="images/app.png" width="40%">
 </p>
 
+---
+### OCR Output on Device
+<p align="center">
+  <img src="images/capture.png" width="40%">
+</p>
+
+---
+
+### Logcat Output Showing OCR Result
+<p align="center">
+  <img src="images/logcat.png" width="60%">
+</p>
+ 
+---
