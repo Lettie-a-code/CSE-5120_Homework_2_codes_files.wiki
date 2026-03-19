@@ -96,6 +96,6 @@ This application was developed as part of a Software Engineering course **(CSE 4
  
 ---
 
-#What is next for the OCR application?
+# 🎤 What is next for the OCR application?
 
 - Quality Assurance test for character and digit recognition. 
