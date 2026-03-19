@@ -15,7 +15,7 @@ Welcome to Optical Character Recognition **(OCR)** home page!
 ---
 
 # 🧠Introduction
-This application was developed for a Software Engineering Class **(CSE 4500)** class under Dr. Jennifer Jin at California State University San Bernardino.  The team project goal was to develop a bill splitting application that is designed to be downloaded onto a mobile device.  This page focuses on the assign task of developing an OCR application.
+This application was developed as part of a Software Engineering course **(CSE 4500)** under Dr. Jennifer Jin at California State University, San Bernardino. The project was a team-based effort to develop a bill-splitting mobile application. While team members contributed to areas such as quality assurance and testing, the design and implementation of the OCR functionality presented here were completed independently by me.
 
 ---
  
@@ -92,3 +92,6 @@ This application was developed for a Software Engineering Class **(CSE 4500)** c
 </p>
  
 ---
+
+#What is next for the OCR application?
+- Quality Assurance test for character and digit recognition.
