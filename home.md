@@ -75,20 +75,20 @@ This application was developed for a Software Engineering Class **(CSE 4500)** c
 ---
 ### App Installed on Android Device
 <p align="center">
-   <img src="" width="40%">
+   <img src="https://github.com/Lettie-a-code/CSE-5120_Homework_2_codes_files/blob/main/images/appInstalled_on_Android.png" width="40%">
 </p>
 
 ---
 ### OCR Output on Device
 <p align="center">
-  <img src="" width="40%">
+  <img src="https://github.com/Lettie-a-code/CSE-5120_Homework_2_codes_files/blob/main/images/imageCaptured.png" width="40%">
 </p>
 
 ---
 
 ### Logcat Output Showing OCR Result
 <p align="center">
-  <img src="" width="60%">
+  <img src="https://github.com/Lettie-a-code/CSE-5120_Homework_2_codes_files/blob/main/images/LogCat_view.png" width="60%">
 </p>
  
 ---
